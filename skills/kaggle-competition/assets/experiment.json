@@ -1,0 +1,10 @@
+{
+  "kind": "experiment",
+  "hypothesis": "UNKNOWN",
+  "changes": "UNKNOWN",
+  "expected_gain": "UNKNOWN",
+  "cost": "UNKNOWN",
+  "risk": "UNKNOWN",
+  "why_now": "UNKNOWN",
+  "config": {"seed": 42, "regularization": 1.0, "max_iter": 500, "drop_columns": []}
+}

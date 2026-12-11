@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kaggle Competition"
+  short_description: "Audit validation and run reproducible Kaggle experiments"
+  default_prompt: "Use $kaggle-competition to review the competition rules and propose a validation plan for my dataset."

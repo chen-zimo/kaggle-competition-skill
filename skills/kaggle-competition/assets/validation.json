@@ -1,0 +1,12 @@
+{
+  "strategy": "UNKNOWN",
+  "folds": 3,
+  "seed": 42,
+  "group_column": null,
+  "time_column": null,
+  "gap": 0,
+  "rationale": "UNKNOWN",
+  "alternatives": "UNKNOWN",
+  "risks": "UNKNOWN",
+  "duplicate_rationale": "UNKNOWN"
+}

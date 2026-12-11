@@ -1,0 +1,34 @@
+{
+  "name": "UNKNOWN",
+  "competition": "UNKNOWN",
+  "adapter": "UNKNOWN",
+  "task": "UNKNOWN",
+  "metric": "UNKNOWN",
+  "target": "UNKNOWN",
+  "id_column": "UNKNOWN",
+  "prediction_column": "UNKNOWN",
+  "deadline": "UNKNOWN",
+  "synthetic": false,
+  "data_dir": "UNKNOWN",
+  "description_source": "UNKNOWN",
+  "files": {"train": "UNKNOWN", "test": "UNKNOWN", "sample_submission": "UNKNOWN"},
+  "brief": {
+    "prediction_question": "UNKNOWN",
+    "sample_unit": "UNKNOWN",
+    "metric_incentive": "UNKNOWN",
+    "costliest_errors": "UNKNOWN",
+    "real_world_task": "UNKNOWN",
+    "likely_misunderstanding": "UNKNOWN",
+    "evidence_sources": "UNKNOWN"
+  },
+  "rules": {
+    "local_training": {"value": "UNKNOWN", "source": "UNKNOWN"},
+    "external_data": {"value": "UNKNOWN", "source": "UNKNOWN"},
+    "pretrained_weights": {"value": "UNKNOWN", "source": "UNKNOWN"},
+    "internet": {"value": "UNKNOWN", "source": "UNKNOWN"},
+    "team": {"value": "UNKNOWN", "source": "UNKNOWN"},
+    "submission_limit": {"value": "UNKNOWN", "source": "UNKNOWN"},
+    "api": {"value": "UNKNOWN", "source": "UNKNOWN"},
+    "licensing": {"value": "UNKNOWN", "source": "UNKNOWN"}
+  }
+}
